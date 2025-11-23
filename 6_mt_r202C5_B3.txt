@@ -1,0 +1,11 @@
+StringID   Type       Battery          x               y              
+D0         d          0                35.0            25.0
+S0         f          2                35.0            35.0
+S15        f          1                34.0            16.0
+C77        c          0                53.0            43.0
+C17        c          0                5.0             30.0
+C37        c          0                20.0            20.0           
+C18        c          0                2.0             60.0
+C72        c          0                35.0            66.0
+
+r fuel consumption rate /1.0/
